@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="140" y1="100" x2="880" y2="930" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#173F35"/>
+      <stop offset="1" stop-color="#0B2926"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="300" y1="240" x2="710" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C8F0C4"/>
+      <stop offset="1" stop-color="#71C78F"/>
+    </linearGradient>
+    <filter id="shadow" x="190" y="170" width="650" height="690" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#071C18" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="240" fill="url(#bg)"/>
+  <circle cx="512" cy="480" r="292" stroke="#BDE8C0" stroke-opacity=".16" stroke-width="3"/>
+  <circle cx="512" cy="480" r="250" stroke="#BDE8C0" stroke-opacity=".10" stroke-width="2" stroke-dasharray="5 17"/>
+  <g filter="url(#shadow)">
+    <!-- Open book: learning and discovery -->
+    <path d="M262 635c92-34 171-24 250 35v116c-79-59-158-69-250-35V635Z" fill="#F8F5E9"/>
+    <path d="M762 635c-92-34-171-24-250 35v116c79-59 158-69 250-35V635Z" fill="#E7EBDD"/>
+    <path d="M512 670v116" stroke="#B4BEAE" stroke-width="8" stroke-linecap="round"/>
+    <path d="M298 668c62-17 114-14 168 10M298 710c62-17 114-14 168 10M726 668c-62-17-114-14-168 10M726 710c-62-17-114-14-168 10" stroke="#9FB3A2" stroke-width="7" stroke-linecap="round"/>
+    <!-- Stylized chordate body / notochord -->
+    <path d="M317 459c69-111 190-165 329-130 69 18 122 61 158 126-50-22-92-23-126-6-47 24-66 71-104 93-45 25-109 14-164-4-43-15-77-23-119-8 7-25 16-48 26-71Z" fill="url(#leaf)"/>
+    <path d="M318 474c103-34 190 53 285 26 75-21 96-105 201-81" stroke="#F4F8E9" stroke-width="17" stroke-linecap="round"/>
+    <!-- Tail -->
+    <path d="M315 452c-59-42-95-42-140-20 36 4 55 25 77 54-22 28-41 49-77 54 45 22 81 21 140-20" fill="#83D29A"/>
+    <!-- Head and eye -->
+    <circle cx="773" cy="445" r="13" fill="#173F35"/>
+    <circle cx="777" cy="441" r="4" fill="#F8F5E9"/>
+    <!-- Etymology root marks -->
+    <path d="M405 347v-52M512 323v-64M619 341v-48" stroke="#E4C875" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="405" cy="285" r="11" fill="#E4C875"/>
+    <circle cx="512" cy="251" r="11" fill="#E4C875"/>
+    <circle cx="619" cy="281" r="11" fill="#E4C875"/>
+  </g>
+  <text x="512" y="872" text-anchor="middle" fill="#F8F5E9" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="700" letter-spacing="10">EBMA</text>
+  <text x="512" y="923" text-anchor="middle" fill="#B9D7C0" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" letter-spacing="5">LEARN THE ROOTS</text>
+</svg>
